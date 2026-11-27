@@ -891,6 +891,7 @@ A curated list of awesome Go frameworks, libraries and software.
 * [shen100/wemall](https://github.com/shen100/wemall) - 基于react, node.js, go开发的微商城（含微信小程序）
 * [mop-tracker/mop](https://github.com/mop-tracker/mop) - Stock market tracker for hackers.
 * [kabukky/journey](https://github.com/kabukky/journey) - A blog engine written in Go, compatible with Ghost themes.
+* [Re13orn/IPA-Decrypt](https://github.com/Re13orn/IPA-Decrypt) - GUI app for macOS that downloads App Store and TestFlight IPAs and decrypts them offline (FairPlay), without a jailbroken device.
 
 ## Graphics and Media
 
